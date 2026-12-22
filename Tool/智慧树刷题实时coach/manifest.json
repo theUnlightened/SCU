@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "习概陪练 · 三平台分屏",
+  "version": "1.6.0",
+  "description": "智慧树练习与复盘，支持 DeepSeek、豆包、千问，可选自动勾选和翻页。",
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chat.deepseek.com/*",
+    "https://examloop.zhihuishu.com/*",
+    "https://ai-smart-course-student-pro.zhihuishu.com/*",
+    "https://www.doubao.com/*",
+    "https://www.qianwen.com/*"
+  ],
+  "action": {
+    "default_title": "开启或收起习概陪练"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "options_page": "help.html"
+}
